@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.app{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    min-height: 100vh;
+}
+
+.todo-list{
+    background-color: black;
+    font-family: "Roboto Mono", monospace;
+    padding: 1rem;
+    min-width: 500px;
+    min-height: 375px;
+    text-align: center;
+}
+
+.title{
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2.3rem;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    gap: 20px;
+}
+
+.form-input, .form-button{
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: 525;
+}
+
+.form-input{
+    outline: none;
+    width: 280px;
+}
+
+.form-button{
+    background-color: black;
+    border: 2.5px solid red;
+    color: white;
+    cursor: pointer;
+    transition-duration: 0.2s;
+}
+
+.form-button:hover{
+    background-color: red;
+    transition-duration: 0.2s;
+}
+
+.list{
+    list-style: none;
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+.task{
+    background-color: red;
+    color: white;
+    padding: 1rem 3rem;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer; 
+}
+
+.task:hover{
+    transform: translateY(-2px);
+}
+
+.check-button, .delete-button, .edit-button{
+    background-color: white;
+    border: 1px solid black;
+    outline: none;
+    padding: 7px;
+    font-size: 1rem;
+    font-weight: 525;
+    cursor: pointer;
+}
+
+.check-button:hover, .delete-button:hover{
+    color: red;
+}
+
+.concluida .content{
+    text-decoration: line-through;
+}
